@@ -6,7 +6,7 @@ Evan has built 7 custom skills for specific workflows. These live in `~/.claude/
 
 | Skill | Purpose | Category |
 |-------|---------|----------|
-| `module-audit` | 3-phase module audit (profile → design → implementation) | Code Review |
+| `module-audit` | 5-phase module audit (ref docs → profile → design → implementation → incremental) | Code Review |
 | `thesis-editor` | Thesis docx editing with formatting constraints | Academic |
 | `docx-editor` | Read/write/edit Word .docx files via python-docx | Document |
 | `pdf-reader` | Extract text, metadata, tables from PDFs | Document |

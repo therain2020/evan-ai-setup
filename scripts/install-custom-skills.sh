@@ -14,7 +14,7 @@ mkdir -p "$SKILLS_DIR"
 
 # Skill list: directory name -> description
 declare -A SKILLS=(
-    ["module-audit"]="Module audit (3-phase code review)"
+    ["module-audit"]="Module audit (5-phase: ref docs → profile → design → implementation → incremental)"
     ["thesis-editor"]="Thesis docx editing with formatting constraints"
     ["docx-editor"]="Word .docx read/write/edit"
     ["pdf-reader"]="PDF text extraction"

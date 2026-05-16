@@ -102,20 +102,24 @@ What kind of diagram?
 
 ## Daily Dev Flow (`/dev-flow`)
 
-Full-cycle feature development:
+Full-cycle feature development with multi-device collaboration:
 
 ```
-/test-driven-development  →  write tests first
+Phase 0: git pull --rebase  →  sync from other device
    ↓
-/implement                →  write code
+Stage 1: /TDD               →  write tests first, then code
    ↓
-/simplify                 →  quality check on diff
+Stage 2: /simplify          →  quality check on diff
    ↓
-/review                   →  deep review
+Stage 3: /review            →  deep review (specialists + adversarial)
    ↓
-/health                   →  run all checks
+PUSH node: git push         →  handoff to other device
    ↓
-/qa (if UI)               →  browser testing
+Stage 4: /health            →  compile + lint + test dashboard
    ↓
-/ship                     →  commit + push + PR
+Stage 5: /qa (if UI)        →  browser testing + fix
+   ↓
+Stage 6: /ship              →  commit + push + PR
 ```
+
+**Multi-device pattern:** Desktop writes code and pushes. Mobile pulls via Phase 0, runs stages 1-3, pushes at PUSH node. Desktop pulls and completes stages 4-6 with full tooling. Continuous checkpoint WIP commits push automatically (`checkpoint_push: true`).

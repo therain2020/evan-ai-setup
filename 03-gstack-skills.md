@@ -75,7 +75,7 @@ cd ~/.claude/skills/gstack && git pull
 
 | Skill | What It Does |
 |-------|-------------|
-| `/dev-flow` | Full cycle: TDD → simplify → review → health → QA → ship |
+| `/dev-flow` | Full cycle: Phase 0 sync → TDD → simplify → review → PUSH → health → QA → ship. Multi-device via checkpoint push. |
 | `/context-save` | Save working state for later resume |
 | `/context-restore` | Resume from saved state |
 | `/retro` | Weekly engineering retrospective |
